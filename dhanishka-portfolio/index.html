@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhanishka C K — AI & Full-Stack Engineer</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">DCK<span class="dot">.</span></div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav__menu-btn" id="menuBtn" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#experience" class="mobile-link">Experience</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__content">
+      <div class="hero__eyebrow">
+        <span class="status-dot"></span>
+        <span>Open to opportunities · Coimbatore, TN</span>
+      </div>
+      <h1 class="hero__name">
+        <span class="line">Dhanishka</span>
+        <span class="line accent">C K</span>
+      </h1>
+      <p class="hero__tagline">
+        Building intelligent systems at the intersection of<br />
+        <span class="typewriter" id="typewriter"></span>
+      </p>
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__num">10+</span>
+          <span class="stat__label">Projects</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num">5+</span>
+          <span class="stat__label">Hackathons</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num">8.89</span>
+          <span class="stat__label">CGPA</span>
+        </div>
+      </div>
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary">View Projects</a>
+        <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <img src="images/profile1.png" alt="Dhanishka C K" class="profile1-photo" />
+      <div class="orb orb--1"></div>
+      <div class="orb orb--2"></div>
+      <div class="code-card">
+        <div class="code-card__header">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="code-card__title">dhanishka.py</span>
+        </div>
+        <pre class="code-card__body"><code><span class="kw">class</span> <span class="cn">Dhanishka</span>:
+  role = <span class="str">"AI Engineer"</span>
+  stack = [<span class="str">"PyTorch"</span>, <span class="str">"OpenCV"</span>,
+           <span class="str">"React"</span>, <span class="str">"Docker"</span>]
+  achievement = <span class="str">"Runner-up 🏆
+  Industry Connect 2026"</span>
+
+  <span class="kw">def</span> <span class="fn">build</span>(self, idea):
+    <span class="kw">return</span> <span class="str">"production-ready"</span></code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section__label">// About me</div>
+      <div class="about__grid">
+        <div class="about__text">
+          <h2 class="section__title">CS undergrad building things that actually work</h2>
+          <p>I'm a Computer Science & Engineering student at <strong>Kumaraguru College of Technology</strong>, Coimbatore with a deep focus on AI, machine learning, and full-stack development.</p>
+          <p>My path into production ML came through winning — placing <strong>runner-up at Industry Connect Hackathon 2026</strong>, which landed me an internship in computer vision and MLOps at Roots Group of Companies. I thrive in fast-paced environments and have consistently delivered functional prototypes within 24–48-hour hackathon windows.</p>
+          <p>I hold a research paper under journal review on smart crime hotspot detection using ensemble ML models — bridging academic depth with real-world impact.</p>
+          <div class="about__badges">
+            <span class="badge">🏆 Hackathon Runner-up</span>
+            <span class="badge">📝 Research Author</span>
+            <span class="badge">🎓 Merit Scholar ×2</span>
+          </div>
+        </div>
+        <div class="about__highlights">
+          <div class="highlight-card">
+            <div class="highlight-card__icon">🎓</div>
+            <div>
+              <div class="highlight-card__title">B.E — Computer Science</div>
+              <div class="highlight-card__sub">Kumaraguru College of Technology · 2024–Present</div>
+              <div class="highlight-card__meta">CGPA: 8.89</div>
+            </div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-card__icon">💼</div>
+            <div>
+              <div class="highlight-card__title">Project Engineer Intern</div>
+              <div class="highlight-card__sub">Roots Group of Companies · June 2026–Present</div>
+              <div class="highlight-card__meta">Computer Vision & MLOps</div>
+            </div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-card__icon">📄</div>
+            <div>
+              <div class="highlight-card__title">Research Under Review</div>
+              <div class="highlight-card__sub">Smart Crime Hotspot Detection</div>
+              <div class="highlight-card__meta">Ensemble ML · Random Forest + Gradient Boosting</div>
+            </div>
+          </div>
+          <img src="images/profile.jpeg" alt="Dhanishka C K" class="profile-photo" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section__label">// Work experience</div>
+      <h2 class="section__title">Where I've worked</h2>
+      <div class="timeline">
+        <div class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role">Project Engineer — Internship</h3>
+                <div class="timeline__company">Roots Group of Companies</div>
+              </div>
+              <div class="timeline__date">June 2026 – Present</div>
+            </div>
+            <div class="timeline__tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">MLOps</span>
+            </div>
+            <ul class="timeline__bullets">
+              <li>Built and optimized a real-time computer vision and image processing pipeline using Python, OpenCV, and PyTorch — <strong>improved inference throughput by ~20%</strong></li>
+              <li>Integrated ML/deep learning models into production systems, managing real-time data ingestion, feature engineering, and inference workflows</li>
+              <li>Secured the internship by placing 2nd at Industry Connect Hackathon 2026, selected from candidates across multiple institutions</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role">ML Engineering Intern (Virtual)</h3>
+                <div class="timeline__company">AICTE–Shell–Edunet Foundation</div>
+              </div>
+              <div class="timeline__date">2024</div>
+            </div>
+            <div class="timeline__tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">IoT</span>
+            </div>
+            <ul class="timeline__bullets">
+              <li>Developed an ML-based irrigation prediction system using soil moisture, temperature, and climate sensor data</li>
+              <li>Applied regression-based ML models with hyperparameter tuning; <strong>reduced agricultural water waste by an estimated 30%</strong></li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role">Virtual Intern — AI Track</h3>
+                <div class="timeline__company">Infosys Springboard 6.0</div>
+              </div>
+              <div class="timeline__date">2024</div>
+            </div>
+            <div class="timeline__tag-row">
+              <span class="tag">AI</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Neural Networks</span>
+              <span class="tag">MLOps</span>
+            </div>
+            <ul class="timeline__bullets">
+              <li>Completed AI & ML specialization covering deep learning, TensorFlow, model deployment, NLP, and feature engineering</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section__label">// Selected projects</div>
+      <h2 class="section__title">Things I've built</h2>
+      <div class="projects__grid">
+
+        <div class="project-card project-card--featured">
+          <div class="project-card__top">
+            <div class="project-card__icon">🤖</div>
+            <div class="project-card__links">
+              <a href="https://github.com/Dhanishka-CK" target="_blank" class="icon-link" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">MultiAgent_Hub</h3>
+          <p class="project-card__desc">AI chatbot that classifies user queries and routes them to domain-specific agents — achieving context-aware responses with under 2s latency through modular agent architecture.</p>
+          <div class="project-card__metrics">
+            <span class="metric"><strong>&lt;2s</strong> latency</span>
+            <span class="metric"><strong>Horizontal</strong> scalability</span>
+          </div>
+          <div class="project-card__tags">
+            <span class="tag">Python</span><span class="tag">LLM</span><span class="tag">Multi-Agent</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__top">
+            <div class="project-card__icon">🔍</div>
+            <div class="project-card__links">
+              <a href="https://github.com/Dhanishka-CK/MultiAgent_Hub" target="_blank" class="icon-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
+          </div>
+          </div>
+          <h3 class="project-card__title">Smart Crime Hotspot Detection</h3>
+          <p class="project-card__desc">Ensemble ML model (Random Forest + Gradient Boosting) predicting crime-prone zones from historical datasets. Extended into a research paper currently under journal review.</p>
+          <div class="project-card__metrics">
+            <span class="metric"><strong>87%</strong> F1-score</span>
+            <span class="metric"><strong>Under</strong> review</span>
+          </div>
+          <div class="project-card__tags">
+            <span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">Ensemble ML</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__top">
+            <div class="project-card__icon">⚡</div>
+            <div class="project-card__links">
+              <a href="https://github.com/Dhanishka-CK/Smart-Crime-Hotspot-Detection" target="_blank" class="icon-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
+          </div>
+          </div>
+          <h3 class="project-card__title">HackFlow — AI Project Manager</h3>
+          <p class="project-card__desc">AI-powered project management tool with Discord integration for real-time task tracking and automated sprint assignments. Automated status notifications and deployment triggers.</p>
+          <div class="project-card__metrics">
+            <span class="metric"><strong>~40%</strong> less overhead</span>
+          </div>
+          <div class="project-card__tags">
+            <span class="tag">Java</span><span class="tag">Discord API</span><span class="tag">AI Automation</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__top">
+            <div class="project-card__icon">📦</div>
+            <div class="project-card__links">
+              <a href="https://github.com/Dhanishka-CK/HackFlow" target="_blank" class="icon-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
+          </div>
+          </div>
+          <h3 class="project-card__title">RepoX — GitHub Repo Explainer</h3>
+          <p class="project-card__desc">NLP-powered AI chatbot that parses GitHub repositories and generates plain-language code summaries. Containerized with Docker for cross-environment deployment.</p>
+          <div class="project-card__metrics">
+            <span class="metric"><strong>~50%</strong> faster onboarding</span>
+          </div>
+          <div class="project-card__tags">
+            <span class="tag">Python</span><span class="tag">NLP</span><span class="tag">GitHub API</span><span class="tag">Docker</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__top">
+            <div class="project-card__icon">♿</div>
+            <div class="project-card__links">
+              <a href="https://github.com/Dhanishka-CK/RepoX" target="_blank" class="icon-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
+          </div>
+          </div>
+          <h3 class="project-card__title">Connect — Assistive Learning Platform</h3>
+          <p class="project-card__desc">Collaborative digital platform for specially-abled children. Accessibility-first design supporting 3+ learning styles. Built with React and deployed via Docker.</p>
+          <div class="project-card__tags">
+            <span class="tag">React</span><span class="tag">HTML</span><span class="tag">Docker</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__top">
+            <div class="project-card__icon">🔐</div>
+            <div class="project-card__links">
+              <a href="https://github.com/Dhanishka-CK/Zero-trust-Network-architecture" target="_blank" class="icon-link" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Zero Trust Network Architecture</h3>
+          <p class="project-card__desc">Identity-driven micro-segmentation using Zero Trust principles in Cisco Packet Tracer. Implemented AAA authentication, VLANs for network isolation, and ACLs for granular access control.</p>
+          <div class="project-card__tags">
+            <span class="tag">Cisco Packet Tracer</span>
+            <span class="tag">AAA</span>
+            <span class="tag">VLANs</span>
+            <span class="tag">ACLs</span>
+            <span class="tag">Networking</span>
+          </div>
+        </div>
+        
+        <div class="project-card">
+          <div class="project-card__top">
+            <div class="project-card__icon">🌱</div>
+            <div class="project-card__links">
+              <a href="https://github.com/Dhanishka-CK/Smart_Irrigation_final" target="_blank" class="icon-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
+          </div>
+          </div>
+          <h3 class="project-card__title">Smart Irrigation System</h3>
+          <p class="project-card__desc">ML-based irrigation prediction using soil moisture, temperature and climate sensor data. Regression models with hyperparameter tuning reduced agricultural water waste by ~30%.</p>
+          <div class="project-card__metrics">
+            <span class="metric"><strong>~30%</strong> less water waste</span>
+          </div>
+          <div class="project-card__tags">
+            <span class="tag">ML</span><span class="tag">IoT</span><span class="tag">Python</span><span class="tag">Scikit-learn</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section__label">// Technical skills</div>
+      <h2 class="section__title">My toolkit</h2>
+      <div class="skills__grid">
+
+        <div class="skill-group">
+          <div class="skill-group__header">
+            <span class="skill-group__icon">🧠</span>
+            <h3>AI / ML / DL</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">PyTorch</span>
+            <span class="pill">TensorFlow</span>
+            <span class="pill">Scikit-learn</span>
+            <span class="pill">Keras</span>
+            <span class="pill">NLP</span>
+            <span class="pill">Feature Engineering</span>
+            <span class="pill">Neural Networks</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group__header">
+            <span class="skill-group__icon">👁️</span>
+            <h3>Computer Vision</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">OpenCV</span>
+            <span class="pill">Image Processing</span>
+            <span class="pill">Object Detection</span>
+            <span class="pill">Real-time Inference</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group__header">
+            <span class="skill-group__icon">⚙️</span>
+            <h3>MLOps & Cloud</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">Docker</span>
+            <span class="pill">AWS EC2</span>
+            <span class="pill">AWS S3</span>
+            <span class="pill">SageMaker</span>
+            <span class="pill">CI/CD Pipelines</span>
+            <span class="pill">GitHub Actions</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group__header">
+            <span class="skill-group__icon">💻</span>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">Python</span>
+            <span class="pill">Java</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">C</span>
+            <span class="pill">C++</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group__header">
+            <span class="skill-group__icon">🌐</span>
+            <h3>Web & Backend</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">React</span>
+            <span class="pill">Node.js</span>
+            <span class="pill">REST APIs</span>
+            <span class="pill">HTML/CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group__header">
+            <span class="skill-group__icon">🗄️</span>
+            <h3>Data & Infra</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">MySQL</span>
+            <span class="pill">GitHub</span>
+            <span class="pill">Computer Networking</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Certifications -->
+      <div class="certs">
+        <div class="section__label" style="margin-top:3rem;">// Certifications</div>
+        <div class="certs__grid">
+          <div class="cert-card">
+            <div class="cert-card__logo">Infosys</div>
+            <div class="cert-card__name">Springboard Virtual Internship 6.0 — AI Track</div>
+            <div class="cert-card__topics">AI · ML · Neural Networks · MLOps</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-card__logo">AI/ML</div>
+            <div class="cert-card__name">AI and Machine Learning Specialization</div>
+            <div class="cert-card__topics">Deep Learning · TensorFlow · Model Deployment · NLP</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-card__logo">+5</div>
+            <div class="cert-card__name">Additional AI & Technical Certifications</div>
+            <div class="cert-card__topics">Python · Data Science · Software Engineering</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section__label">// Let's connect</div>
+      <h2 class="section__title">Open to opportunities</h2>
+      <p class="contact__sub">I'm currently pursuing my B.E while working as a Project Engineer Intern. Open to collaborations, research opportunities, and internships in AI/ML and full-stack development.</p>
+      <div class="contact__cards">
+        <a href="mailto:dhanishka1000@gmail.com" class="contact-card">
+          <div class="contact-card__icon">✉️</div>
+          <div class="contact-card__label">Email</div>
+          <div class="contact-card__value">dhanishka1000@gmail.com</div>
+        </a>
+        <a href="tel:+916380707798" class="contact-card">
+          <div class="contact-card__icon">📞</div>
+          <div class="contact-card__label">Phone</div>
+          <div class="contact-card__value">call</div>
+        </a>
+        <a href="https://github.com/Dhanishka-CK" target="_blank" class="contact-card">
+          <div class="contact-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </div>
+          <div class="contact-card__label">GitHub</div>
+          <div class="contact-card__value">github.com</div>
+        </a>
+        <a href="www.linkedin.com/in/dhanishka-c-k-38733932a" target="_blank" class="contact-card">
+          <div class="contact-card__icon">💼</div>
+          <div class="contact-card__label">LinkedIn</div>
+          <div class="contact-card__value">LinkedIn</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__logo">DCK<span class="dot">.</span></div>
+        <div class="footer__copy">Designed & built by Dhanishka C K · 2026</div>
+        <div class="footer__links">
+          <a href="mailto:dhanishka1000@gmail.com">Email</a>
+          <a href="https://github.com/Dhanishka-CK" target="_blank">GitHub</a>
+          <a href="www.linkedin.com/in/dhanishka-c-k-38733932a" target="_blank">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
